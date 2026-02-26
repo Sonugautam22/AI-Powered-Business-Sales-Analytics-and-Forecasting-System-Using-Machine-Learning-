@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sales Analytics Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h2>📊 Add Sales Record</h2>
+
+    <form action="/add" method="POST">
+        <input type="text" name="product" placeholder="Product Name" required>
+        <input type="number" name="quantity" placeholder="Quantity" required>
+        <input type="number" name="price" placeholder="Price" required>
+        <input type="date" name="date" required>
+        <button type="submit">Submit Data</button>
+    </form>
+</div>
+
+</body>
+</html>
